@@ -7,7 +7,7 @@ research paper, and a live Streamlit dashboard.
 
 Built by **Amrita Pandey** — Business / BI Analyst.
 
-**Live dashboard:** _add your Streamlit URL here after deploying_
+**Live dashboard:** (https://predictive-care-load-forecasting-hshutndhcu6mwwtkrgexsr.streamlit.app/)
 **Research paper:** [`reports/UAC_Forecasting_Research_Paper.pdf`](reports/UAC_Forecasting_Research_Paper.pdf)
 
 ![Forecast preview](assets/exec_forecast.png)
